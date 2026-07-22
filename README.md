@@ -1,70 +1,136 @@
-# Getting Started with Create React App
+# Projeto Spotify
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Clone da interface do Spotify desenvolvido com **React**, recriando a experiência visual da plataforma de streaming de música. O projeto foi desenvolvido com o objetivo de praticar conceitos de desenvolvimento front-end, componentização, gerenciamento de estados e desenvolvimento de interfaces modernas.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Sobre o Projeto
 
-### `npm start`
+Este projeto reproduz a interface do Spotify utilizando React, oferecendo uma experiência semelhante à da plataforma original. Durante o desenvolvimento foram aplicados conceitos fundamentais de organização de componentes, estilização e boas práticas de desenvolvimento.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tecnologias Utilizadas
 
-### `npm test`
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Node.js
+- NPM
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Funcionalidades
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Interface inspirada no Spotify
+- Pesquisa de artistas
+- Exibição de álbuns
+- Listagem de músicas
+- Layout responsivo
+- Navegação dinâmica utilizando React
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Estrutura do Projeto
 
-### `npm run eject`
+```text
+spotify-react/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.js
+│   └── index.js
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Como Executar o Projeto
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Clone o repositório:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+git clone https://github.com/mariaeduardamartinsrodrigues/Projeto-Spotify.git
+```
 
-## Learn More
+Acesse a pasta do projeto:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+cd Projeto-Spotify/spotify-react
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Instale as dependências:
 
-### Code Splitting
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Execute a aplicação:
 
-### Analyzing the Bundle Size
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+A aplicação estará disponível em:
 
-### Making a Progressive Web App
+```text
+http://localhost:3000
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## Objetivos do Projeto
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Praticar o desenvolvimento de aplicações com React.
+- Aprimorar a componentização da interface.
+- Aplicar conceitos de organização de projetos Front-end.
+- Desenvolver interfaces modernas e responsivas.
+- Utilizar boas práticas de desenvolvimento e versionamento com Git.
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## Aprendizados
 
-### `npm run build` fails to minify
+Durante o desenvolvimento deste projeto foram aplicados conhecimentos sobre:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Componentes React
+- React Hooks
+- Organização de arquivos
+- Gerenciamento de estados
+- Estrutura de aplicações React
+- Versionamento com Git e GitHub
+
+---
+
+## Melhorias Futuras
+
+- Implementação de autenticação de usuários.
+- Integração com a API oficial do Spotify.
+- Player funcional para reprodução de músicas.
+- Criação de playlists personalizadas.
+- Sistema de favoritos.
+- Busca avançada de músicas, artistas e álbuns.
+- Melhorias na responsividade e acessibilidade.
+
+---
+
+## Desenvolvedora
+
+**Maria Eduarda Martins Rodrigues**
+
+GitHub: https://github.com/mariaeduardamartinsrodrigues
+
+LinkedIn: *(adicione o link do seu perfil)*
+
+---
+
+## Licença
+
+Este projeto foi desenvolvido para fins acadêmicos e de aprendizado, sem fins comerciais.
